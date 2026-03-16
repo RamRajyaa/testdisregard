@@ -1,0 +1,5 @@
+# Ignore Windows system files
+Thumbs.db
+
+# Ignore the temporary logs folder
+temp-logs/
